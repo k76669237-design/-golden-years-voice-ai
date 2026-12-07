@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Golden Years - Voice AI Companion</title>
+<style>
+  body { font-family: Arial; text-align: center; background: #FFF8E1; padding: 20px; }
+  h1 { color: #E65100; font-size: 32px; }
+  .card { background: white; padding: 20px; border-radius: 20px; margin: 15px; box-shadow: 0 4px 10px #ccc; }
+  button { background: #E65100; color: white; border: none; padding: 18px 25px; font-size: 20px; border-radius: 50px; margin: 10px; }
+  .footer { margin-top: 20px; font-size: 14px; color: #555; }
+</style>
+</head>
+<body>
+
+<h1>🌼 Golden Years 🌼</h1>
+<p><b>Voice la Pesum AI Thozhi</b><br>Age Aanavargalukku Oru Anbana Thunai</p>
+
+<div class="card">
+  <h2>Vanakkam! 🙏</h2>
+  <p id="status">En kooda pesa keela irukka button ah click pannunga</p>
+  <button onclick="speakAI()">🎤 En Kooda Pesu</button>
+  <p id="output"></p>
+</div>
+
+<div class="card">
+  <h3>Features</h3>
+  <p>✅ Voice la Pesum - Type panna vendaam</p>
+  <p>✅ Marundhu Reminder - Voice la sollum</p>
+  <p>✅ Kadha, Paatu Sollum</p>
+  <p>✅ Thaniya Irukkum Podhu Thunaiya Irukkum</p>
+</div>
+
+<div class="footer">
+  <b>Project By:</b><br>
+  S. Keerthana<br>
+  B.Sc Information Technology - 1st Year<br>
+  St. Antony's College of Arts and Science for Women,<br>
+  Thamaraippadi, Dindigul
+</div>
+
+<script>
+function speakAI() {
+  document.getElementById('status').innerText = "Naan pesuren... Kelunga!";
+  document.getElementById('output').innerText = "Vanakkam Paati! Naan Golden Years AI. Ungalukku eppidi irukku? Marundhu kudichiteengala?";
+  
+  let msg = new SpeechSynthesisUtterance("Vanakkam Paati! Naan Golden Years AI. Ungalukku eppidi irukku? Marundhu kudichiteengala?");
+  msg.lang = 'ta-IN';
+  msg.rate = 0.9;
+  window.speechSynthesis.speak(msg);
+}
+</script>
+
+</body>
+</html>
